@@ -1,0 +1,34 @@
+{
+  "name": "blockchain-ehr",
+  "version": "1.0.0",
+  "description": "基于区块链的电子病历共享系统",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "ehr",
+    "medical-records"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "ethers": "^6.7.1",
+    "crypto-js": "^4.1.1",
+    "ipfs-http-client": "^60.0.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "hardhat": "^2.17.3",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
